@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12328.437 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Vnc.Client", "Vnc.Client\Vnc.Client.csproj", "{0B730A59-1F27-4429-A4F5-FC52CC7D6994}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Vnc.Server", "Vnc.Server\Vnc.Server.csproj", "{D94C7A21-8B8D-48C0-BE88-6A38CF28AA48}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "Vnc.Shared", "Vnc.Shared\Vnc.Shared.shproj", "{7A57E0E5-925F-4D84-94E4-C58E5EF8AA81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0B730A59-1F27-4429-A4F5-FC52CC7D6994}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B730A59-1F27-4429-A4F5-FC52CC7D6994}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B730A59-1F27-4429-A4F5-FC52CC7D6994}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B730A59-1F27-4429-A4F5-FC52CC7D6994}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D94C7A21-8B8D-48C0-BE88-6A38CF28AA48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D94C7A21-8B8D-48C0-BE88-6A38CF28AA48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D94C7A21-8B8D-48C0-BE88-6A38CF28AA48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D94C7A21-8B8D-48C0-BE88-6A38CF28AA48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7900DA39-11CB-487A-8CCF-ABD9EB26B5F4}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Vnc.Shared\Vnc.Shared.projitems*{0b730a59-1f27-4429-a4f5-fc52cc7d6994}*SharedItemsImports = 5
+		Vnc.Shared\Vnc.Shared.projitems*{d94c7a21-8b8d-48c0-be88-6a38cf28aa48}*SharedItemsImports = 5
+	EndGlobalSection
+EndGlobal

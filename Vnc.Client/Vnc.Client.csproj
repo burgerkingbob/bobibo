@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Vnc.Client</AssemblyName>
+    <RootNamespace>Vnc.Client</RootNamespace>
+    <OutputType>WinExe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <Import Project="..\Vnc.Shared\Vnc.Shared.projitems" Label="Shared" />
+</Project>

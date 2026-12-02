@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Vnc.Server</AssemblyName>
+    <RootNamespace>Vnc.Server</RootNamespace>
+    <OutputType>WinExe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Vnc.Server.Forms\Simple_Monitor_Icon.png" LogicalName="Vnc.Server.Forms.Simple_Monitor_Icon.png" />
+  </ItemGroup>
+  <Import Project="..\Vnc.Shared\Vnc.Shared.projitems" Label="Shared" />
+</Project>
